@@ -7,8 +7,9 @@ I build Laravel backends and REST APIs: database design, clean service-layer str
 I'm currently a backend developer at [Serv5](https://serv5.com) in Mansoura, Egypt, working on Laravel APIs and CMS platforms for client projects. About a year and a half of production experience.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osama-gamal1)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/osama726)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:oosamaaggamall@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-osamaa.page.gd-1F6F54?style=flat-square&logo=googlechrome&logoColor=white)](https://osamaa.page.gd)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1F6F54?style=flat-square&logo=googlechrome&logoColor=white)](https://osamaa.page.gd)
 
 ---
 
@@ -33,19 +34,10 @@ A product search API built for large catalogues. Each request runs through valid
 
 A booking API where reservations against a shared resource can never exceed its capacity, including under concurrent requests across more than one app instance. The locking approach, the trade-offs and the test suite are all written up in the repo.
 
-### [Job Board](https://github.com/osama726/Job-board)
-`Laravel` `Docker` `MySQL`
+### [Discover Islam](https://discoverislamway.com/)
+`Laravel` `MySQL` `Sanctum` `REST API`
 
-A job board split into two Laravel applications, the job-seeker app and the back-office admin, in one Dockerised repo with MySQL 8 and phpMyAdmin wired through Docker Compose.
-
-### [Laravel Blog System](https://github.com/osama726/Blog-site)
-`Laravel` `MySQL` `JWT`
-
-A multi-role blog platform (admin, editor, reader) with post CRUD, server-side pagination and comments, authenticated with JWT.
-
----
-
-**More on GitHub:** [online-restaurant](https://github.com/osama726/online-restaurant), a Laravel REST API for restaurant ordering (menu, cart, orders, delivery), still in progress. [My_website](https://osamaa.page.gd), the vanilla-PHP MVC portfolio CMS that runs my site.
+The backend behind Discover Islam, a trilingual (Arabic, English, French) dawah platform. I built the Laravel and MySQL layer that serves its Next.js frontend: the content models, the REST endpoints, and role-based access control across five user types with Sanctum and Spatie Permission.
 
 ---
 
