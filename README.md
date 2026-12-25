@@ -10,8 +10,8 @@ I'm currently a backend developer at [Serv5](https://serv5.com) in Mansoura, Egy
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/osama726)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:oosamaaggamall@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1F6F54?style=flat-square&logo=googlechrome&logoColor=white)](https://osamaa.page.gd)
-[![Call +20 155 809 0343](https://img.shields.io/badge/%2B20%20155%20809%200343-0B7285?style=flat-square)](tel:+201558090343)
-[![Call +20 109 815 4424](https://img.shields.io/badge/%2B20%20109%20815%204424-0B7285?style=flat-square)](tel:+201098154424)
+![Call +20 155 809 0343](https://img.shields.io/badge/%2B20%20155%20809%200343-0B7285?style=flat-square)
+![Call +20 109 815 4424](https://img.shields.io/badge/%2B20%20109%20815%204424-0B7285?style=flat-square)
 
 ---
 
@@ -53,4 +53,4 @@ A booking API where reservations against a shared resource can never exceed its 
 - LinkedIn: [osama-gamal1](https://www.linkedin.com/in/osama-gamal1)
 - Email: [oosamaaggamall@gmail.com](mailto:oosamaaggamall@gmail.com)
 - Portfolio: [osamaa.page.gd](https://osamaa.page.gd)
-- Call: [+20 155 809 0343](tel:+201558090343) or [+20 109 815 4424](tel:+201098154424)
+- Call: +20 155 809 0343 or +20 109 815 4424
