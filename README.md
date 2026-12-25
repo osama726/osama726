@@ -1,80 +1,56 @@
-<h1 align="center">Hi, I'm Osama</h1>
-<h3 align="center">Web Developer | Passionate about building open-source projects 🚀</h3>
-<p align="center">
-  <a href="https://www.linkedin.com/in/osama-gamal1" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:oosamaaggamall@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://wa.me/201098154424" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  </a>
-  <a href="https://x.com/Osama_Gamalll" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
-  <a href="https://www.facebook.com/share/1B5h5CyF5T/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-  </a>
-</p>
+# Hi, I'm Osama
+
+**Backend Developer · PHP & Laravel**
+
+I build Laravel backends and REST APIs: database design, clean service-layer structure, and the parts that keep an app reliable in production (validation, caching, query optimisation, Dockerised environments).
+
+I'm currently a backend developer at [Serv5](https://serv5.com) in Mansoura, Egypt, working on Laravel APIs and CMS platforms for client projects. About a year and a half of production experience.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/osama-gamal1)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:oosamaaggamall@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-osamaa.page.gd-1F6F54?style=flat-square&logo=googlechrome&logoColor=white)](https://osamaa.page.gd)
 
 ---
 
-## 🧑‍💻 About Me
-- Web Developer (Back-End)
-- Technologies: **PHP** and **Laravel**
-- I love building practical web applications and sharing knowledge
-- Goal: Keep improving my skills and contribute to impactful projects
+## What I work with
+
+- **Backend:** PHP 8, Laravel, REST API design, Filament, OpenCart customisation
+- **Database:** MySQL (schema design, indexing, FULLTEXT search, query tuning)
+- **Tooling:** Docker & Docker Compose, Git, Postman
+- **Practices:** service and action layers, DTOs, form-request validation, API resources, Pest / PHPUnit tests
 
 ---
 
-## 📂 Featured Projects
-<ul>
-  <li>
-    🎨 <a href="https://osamaa.page.gd/" target="_blank" rel="noopener noreferrer">
-      Portfolio Website
-    </a> — Personal portfolio to showcase my work
-  </li>
-  <li>
-    📝 <a href="https://pharmafriend.gt.tc/pharma_friend/front/home_page.php" target="_blank" rel="noopener noreferrer">
-      Medical Website
-    </a> — Website for integrated medical services
-  </li>
-</ul>
----
+## Featured projects
 
-## 🛠️ Skills
+### [Product Search System](https://github.com/osama726/Product-Search-System)
+`Laravel` `MySQL` `REST API`
 
-### 🔹 Back-End
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+A product search API built for large catalogues. Each request runs through validation, a DTO, an action class and service-built queries, with FULLTEXT search (and a LIKE fallback for short terms), category, price and stock filters, sorting, pagination, and caching for repeated searches. Includes a Blade demo UI for hitting the endpoints.
 
-### 🔹 Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### [Reservation System](https://github.com/osama726/Reservation-system)
+`Laravel` `Pest`
 
-### 🔹 Front-End
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+A booking API where reservations against a shared resource can never exceed its capacity, including under concurrent requests across more than one app instance. The locking approach, the trade-offs and the test suite are all written up in the repo.
 
-### 🔹 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### [Job Board](https://github.com/osama726/Job-board)
+`Laravel` `Docker` `MySQL`
 
-### 🔹 Fundamentals
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-323330?style=for-the-badge&logo=databricks&logoColor=white)
+A job board split into two Laravel applications, the job-seeker app and the back-office admin, in one Dockerised repo with MySQL 8 and phpMyAdmin wired through Docker Compose.
+
+### [Laravel Blog System](https://github.com/osama726/Blog-site)
+`Laravel` `MySQL` `JWT`
+
+A multi-role blog platform (admin, editor, reader) with post CRUD, server-side pagination and comments, authenticated with JWT.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=osama726&show_icons=true&theme=tokyonight" alt="Osama's GitHub stats"/>
-</p>
+**More on GitHub:** [online-restaurant](https://github.com/osama726/online-restaurant), a Laravel REST API for restaurant ordering (menu, cart, orders, delivery), still in progress. [My_website](https://osamaa.page.gd), the vanilla-PHP MVC portfolio CMS that runs my site.
 
 ---
 
-⭐️ If you like my work, feel free to give a **Star** to any of my repositories — it motivates me to share more!
+## Get in touch
+
+- LinkedIn: [osama-gamal1](https://www.linkedin.com/in/osama-gamal1)
+- Email: [oosamaaggamall@gmail.com](mailto:oosamaaggamall@gmail.com)
+- Portfolio: [osamaa.page.gd](https://osamaa.page.gd)
